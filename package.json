@@ -1,0 +1,16 @@
+{
+  "name": "yar-dars",
+  "version": "4.0.0",
+  "description": "سامانه هوشمند کمک آموزشی",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "better-sqlite3": "^11.8.1"
+  }
+}
